@@ -7,7 +7,7 @@
 We use GitHub issues to keep track of what needs to be worked on. Feel free to take a look at the current issues list [here](https://github.com/CodecademyCommunity/CodecademyCommunity.github.io/issues).
 
 ## Assigning an issue
-If you see an issue that you would like to work on that's great! To help keep track of what everyone is working on please assign it to yourself to show that you're tackling: <br/>
+If you see an issue that you would like to work on that's great! To help keep track of what everyone is working on please assign it to yourself so we can see who is working on which issues: <br/>
 <img src="https://i.ibb.co/0BJ59DB/Screenshot-2022-02-06-085840.png" alt="Screenshot-2022-02-06-085840" border="0"><br/>
 If you are not part of our org and therefore cannot self assign to the issue feel free to leave a comment asking us to assign it to you.
 
